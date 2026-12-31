@@ -1,0 +1,54 @@
+Build a responsive, single-page personal portfolio website for me. I have attached my photo. Use it in the hero section exactly as it is, without editing my face or appearance.
+
+DESIGN
+- Elegant, professional finance theme: navy, white and a soft gold accent
+- Clean fonts (serif headings, sans-serif body) and plenty of white space
+- Sticky navigation bar with smooth scrolling
+- Cards for interests and goals, a timeline for education, a table for skills
+- Subtle fade-in animations, mobile-friendly, accessible contrast
+- One relevant illustration or icon per section, no watermarks or other websites' names
+- Deliver as a single HTML file with CSS and JavaScript included
+
+CONTENT (use only these facts; do not invent experience, marks or awards)
+
+Hero: Harinisri Radhakrishnan | Economics Graduate | Aspiring Financial Analyst
+Finance · Economics · Analytical Thinking · Continuous Learning
+Tagline: "Transforming knowledge into insights and aspirations into achievements."
+
+About Me: I completed my BA in Economics in 2025 at Shrimati Indira Gandhi College. I am interested in financial analysis, credit analysis, economics and business management. I am preparing for IELTS Academic and economics entrance examinations for higher education and international opportunities. My ambition is to become a skilled Financial Analyst.
+
+Academic Journey (timeline):
+- BA Economics, Shrimati Indira Gandhi College, completed 2025
+- IELTS Academic preparation, ongoing
+- Economics entrance examination preparation, ongoing
+
+Academic Interests (4 cards):
+- Finance: financial systems, statements, investments, decision-making
+- Credit Analysis: credit risk, borrower strength, lending decisions
+- Economics: trends, market behaviour, economic policy
+- Business Management: organisation, strategy, decision-making
+
+Skills (table with how I apply each):
+- Communication: expressing ideas clearly and effectively
+- Problem-solving: approaching challenges with practical thinking
+- Logical reasoning: evaluating information systematically
+- Analytical thinking: understanding information and identifying patterns
+- Time management: organising priorities and staying consistent
+- Continuous learning: developing knowledge and new capabilities
+- Critical thinking: evaluating information before making decisions
+
+Learning Journey:
+- IELTS: academic vocabulary, reading, writing structure, speaking confidence, listening
+- Entrance exams: micro and macroeconomics, economic theory, quantitative and logical reasoning, economic analysis, research thinking
+
+Career Vision: financial statement analysis, financial modelling and forecasting, credit risk assessment, financial research, data interpretation, business and economic analysis, strategic decision-making
+
+Future Goals:
+- Higher education: postgraduate study in Finance or a related field, possibly abroad
+- Professional: technical and analytical skills, knowledge of financial markets and credit analysis, business communication, internships and entry-level roles
+- Long term: successful Financial Analyst with expertise in research and data-driven decisions
+
+Personal Philosophy (highlighted quote): "Learning is a continuous journey, and growth begins when we remain curious, embrace challenges and commit ourselves to improvement."
+
+Let's Connect: I welcome academic, internship and professional opportunities.
+Email: lvenshree@gmail.com (show as a clickable button)
